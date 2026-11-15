@@ -4,16 +4,7 @@
 
 </div>
 
-# Hi there 👋
-
-I build small tools for **Windows**, rice **Linux desktops**, and keep everything **local-first** — free software, no cloud dependency, no nonsense.
-
-- 🔧 Currently working on: **[gwblocker](https://github.com/iijawadm/gwblocker)** — a 12 KB Windows tray app that stops the Start menu and game-breaking shortcuts from ruining fullscreen gaming
-- 🎨 Also: **[hyperos-theme](https://github.com/iijawadm/hyperos-theme)** — a GNOME theme inspired by Xiaomi's HyperOS (GTK, icons, sounds, fonts)
-- 📦 **[javamaker-gui](https://github.com/iijawadm/javamaker-gui)** — my other project
-- 💾 Everything I publish is **GPL or MIT** — take it, change it, share it
-
-## Projects
+# Projects
 
 [![gwblocker](https://img.shields.io/badge/🛡️-gwblocker-green?style=flat-square)](https://github.com/iijawadm/gwblocker)
 [![hyperos-theme](https://img.shields.io/badge/🎨-hyperos--theme-orange?style=flat-square)](https://github.com/iijawadm/hyperos-theme)
